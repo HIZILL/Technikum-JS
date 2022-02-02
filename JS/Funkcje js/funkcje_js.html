@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+//// JEDNA Z KILKU FUNKCJI
+// function tv(cienzar,przekatna,wyswietlacz,czestotliwosc,rok_produkcji){
+// this.cienzar=cienzar;
+// this.przekatna=przekatna;
+// this.wyswietlacz=wyswietlacz;
+// this.czestotliwosc="50 "+"HZ";
+// this.rok_produkcji=rok_produkcji
+// };
+// tv.prototype.wyp=function(){
+//     document.write("TV"+"<br>"+"Ciężar: "+this.cienzar+"<br>"+"Przekątna: "+this.przekatna+"<br>"+"wyświetlacz: "+this.wyswietlacz+"<br>"+"Czestotlowość: "+this.czestotliwosc+"<br>"+"Rok produkcji: "+this.rok_produkcji);
+// }
+// let tv1 = new tv(prompt("Podaj ciężar"),prompt("Podaj przekątną"),prompt("Podaj wyświetlacz"),this.czestotliwosc,prompt("Podaj rok produkcji"));
+// tv1.wyp();
+
+
+
+
+
+// GORSZE TWORZENIE OBIEKTU
+// let osoba ={
+// Wzrost:prompt("Podaj wzrost"),
+// kolor_wlosow:prompt("Podaj kolor oczu"),
+// kolor_oczu:"czarny",
+// wiek: "19",
+// brum : function(){
+//     document.write("OSOBA<br>");
+//     document.write(osoba.Wzrost+"<br>");
+//     document.write(osoba.kolor_wlosow+"<br>");
+//     document.write(osoba.kolor_oczu+"<br>");
+//     document.write(osoba.wiek+"<br><br>");
+// }
+// }
+// osoba.brum();
+
+
+
+
+
+
+
+//// LEPSZE TWORZENIE OBIEKTU
+// function tele(model,przekatna){
+// this.model = model;
+// this.przekatna= przekatna;
+// }
+// let tv1 = new tele(" samsung ",65);
+// let tv2 = new tele(" LG ",55);
+
+// tele.prototype.wyp=function(){
+//     document.write("TV"+this.model+ this.przekatna+"<br>");
+// }
+// tv1.wyp();
+// tv2.wyp();
+
+
+
+
+
+
+
+// //LEPSZE TWORZENIE OBIEKTU
+// function psy_2(Rasa,Siersc,Przeznaczenie,wiek){
+//     this.Rasa=Rasa;
+//     this.Siersc=Siersc;
+//     this.Przeznaczenie=Przeznaczenie;
+//     this.wiek=19;
+// }
+
+
+// psy_2.prototype.wyp=function(){
+//     document.write("<br><br>"+"Pies"+"<br>"+"Rasa to: "+this.Rasa+"<br>"+"Siersc to: "+this.Siersc+"<br>"+"Przeznaczenie to: "+this.Przeznaczenie+"<br>"+"Wiek jest to: "+this.wiek);
+// }
+
+// let pies1 = new psy_2(prompt("Podaj rase"),prompt("Podaj sierści"),prompt("podaj przeznaczenie"));
+// let pies2 = new psy_2(prompt("Podaj rase"),prompt("Podaj sierści"),prompt("podaj przeznaczenie"));
+// let pies3 = new psy_2(prompt("Podaj rase"),prompt("Podaj sierści"),prompt("podaj przeznaczenie"));
+// pies1.wyp();
+// pies2.wyp();
+// pies3.wyp();
+
+
+
+
+
+// document.write("<br>");
+//         document.write("ZADANIE 1");
+//         document.write("<br>");
+//         function ad(){
+//             document.write("cos");
+//         }
+//         ad()
+
+//         document.write("<br>");
+
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("ZADANIE 2");
+// document.write("<br>");
+//         function func()
+//         {
+//             document.write("Pierwsza instrukcja document.write.");
+//             return;
+//             document.write("Druga instrukcja document.write.");
+//         }
+//         func()
+//         document.write("<br>");
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("ZADANIE 3");
+// document.write("<br>");
+//         function nazwa(a){
+//             document.write(a)
+//             a++;
+//             document.write(a)
+//             a*=5;
+//             document.write(a)
+//         }
+//         nazwa(1)
+//         document.write("<br>");
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("ZADANIE 4");
+//         document.write("<br>");
+
+// let a1=10;
+// let a2=20;
+// function dodaj(a1,a2){ // zmienne w funkcji
+//     dodaj=a1+a2; // jak powstaje dodawanie warunek
+//     return dodaj; // musi być wywołaj bo inaczej nie działa
+// }
+//   document.write(dodaj(a1,a2)); // wyświetlanie to cos innego niż wywołanie !!!
+
+
+
+
+
+//   document.write("<br>");
+//   document.write("<br>");
+//         document.write("ZADANIE 5");
+//         document.write("<br>");
+
+//         function dodaj_2(d,f){ // zmienne
+//             suma=d+f; // warunek
+//             return suma; // wywołaj
+
+//         }
+//         document.write(dodaj_2(5,10)); // jedno polecenie(wyświetlenie)
+//         let x=dodaj_2(12,55); // drugie polecenie
+//         document.write("<br>");
+//         document.write(x); // pokaż drugie polecenie (wyświetlenie)
+
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("<br>");
+//         document.write("ZADANIE 6");
+//         document.write("<br>");
+
+// let li_1=2;
+// let li_2=3;
+// let znak = prompt("Podaj znak");
+// function sum(li_1,li_2,znak){
+// let wynik;
+//         switch(znak){
+
+//             case "+":
+//                 wynik=li_1+li_2;
+//             break;
+
+//             case "-":
+//             wynik=li_1-li_2;
+//             break;
+
+//             case "*":
+//                 wynik=li_1*li_2;
+//                 break;
+
+//             case "/":
+//             wynik=li_1/li_2;
+//                 break;
+
+//                 default:
+//                 wynik="Nie wpisałeś znaku matematycznego";
+//                     break;
+//         }
+//        return wynik;
+
+//     }
+//     document.write(sum(li_1,li_2,znak));
+
+
+// document.write("<br>");
+//         document.write("ZADANIE 1");
+//         document.write("<br>");
+//         function ad(){
+//             document.write("cos");
+//         }
+//         ad()
+
+//         document.write("<br>");
+
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("ZADANIE 2");
+// document.write("<br>");
+//         function func()
+//         {
+//             document.write("Pierwsza instrukcja document.write.");
+//             return;
+//             document.write("Druga instrukcja document.write.");
+//         }
+//         func()
+//         document.write("<br>");
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("ZADANIE 3");
+// document.write("<br>");
+//         function nazwa(a){
+//             document.write(a)
+//             a++;
+//             document.write(a)
+//             a*=5;
+//             document.write(a)
+//         }
+//         nazwa(1)
+//         document.write("<br>");
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("ZADANIE 4");
+//         document.write("<br>");
+
+// let a1=10;
+// let a2=20;
+// function dodaj(a1,a2){ // zmienne w funkcji
+//     dodaj=a1+a2; // jak powstaje dodawanie warunek
+//     return dodaj; // musi być wywołaj bo inaczej nie działa
+// }
+//   document.write(dodaj(a1,a2)); // wyświetlanie to cos innego niż wywołanie !!!
+
+
+
+
+
+//   document.write("<br>");
+//   document.write("<br>");
+//         document.write("ZADANIE 5");
+//         document.write("<br>");
+
+//         function dodaj_2(d,f){ // zmienne
+//             suma=d+f; // warunek
+//             return suma; // wywołaj
+
+//         }
+//         document.write(dodaj_2(5,10)); // jedno polecenie(wyświetlenie)
+//         let x=dodaj_2(12,55); // drugie polecenie
+//         document.write("<br>");
+//         document.write(x); // pokaż drugie polecenie (wyświetlenie)
+
+
+
+
+
+
+
+//         document.write("<br>");
+//         document.write("<br>");
+//         document.write("ZADANIE 6");
+//         document.write("<br>");
+
+// let li_1=2;
+// let li_2=3;
+// let znak = prompt("Podaj znak");
+// function sum(li_1,li_2,znak){
+// let wynik;
+//         switch(znak){
+
+//             case "+":
+//                 wynik=li_1+li_2;
+//             break;
+
+//             case "-":
+//             wynik=li_1-li_2;
+//             break;
+
+//             case "*":
+//                 wynik=li_1*li_2;
+//                 break;
+
+//             case "/":
+//             wynik=li_1/li_2;
+//                 break;
+
+//                 default:
+//                 wynik="Nie wpisałeś znaku matematycznego";
+//                     break;
+//         }
+//        return wynik;
+
+//     }
+//     document.write(sum(li_1,li_2,znak));
+
+
+//        // zadanie 1
+
+//         let a=prompt(("Podaj a"));
+//         function cos(a){
+
+// document.write(a);
+//         };
+// document.write(cos(a));
+
+
+
+
+// // zadanie 2
+// li_1=1;
+// li_2=1;
+// function dodaj(li_1,li_2){
+// dodaj=li_1+li_2;
+//     return dodaj;
+// };
+// document.write(dodaj(li_1,li_2));
+
+
+      //   // Zadanie na lekcji - kim jesteś?
+      //   function plec() {
+      //     let pl = prompt("Podaj swoją płeć");
+      //     if (pl[pl.length - 1] == "a") {
+      //       document.write("Jesteś kobietą");
+      //     } else {
+      //       document.write("Jesteś męzczyzną");
+      //     }
+      //   }
+      //   plec();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+</body>
+</html>

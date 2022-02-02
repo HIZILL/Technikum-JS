@@ -1,0 +1,69 @@
+Wykorzystywanie Switch JS w HTML
+<!DOCTYPE html>
+<html>
+  <head>
+
+  </head>
+  <body>
+    <script>
+      let wiek = parseInt(prompt("podaj wiek")); // let to zmienna
+      switch (
+        wiek //switch w nawiasie musi mieć zmienna wiek ponieważ o nią prosisz
+      ) {
+        case 14:
+          document.write("Masz 14 lat");
+          break; // break może być wszędzie na konicu
+
+        case 15:
+          document.write("masz 15 lat");
+          break;
+
+        default:
+          // nie musi być ostatni
+          document.write("nie wiem ile masz lat");
+          break;
+      }
+      // dzięki <script> dodajesz do kodu JS
+    </script>
+  </body>
+</html>
+
+
+
+
+<!--Drugi Przykład z switch-->
+<!DOCTYPE html>
+<html>
+  <head> </head>
+  <body>
+    <script>
+      let znak = prompt("podaj znak");
+      let liczba1 = parseFloat(prompt("podaj liczbę 1"));
+      let liczba2 = parseFloat(prompt("podaj liczę 2"));
+      let wynik;
+
+      switch (znak) {
+        case "+":
+          wynik = liczba1 + liczba2;
+          break;
+
+        case "-":
+          wynik = liczba1 - liczba2;
+          break;
+
+        case "*":
+          wynik = liczba1 * liczba2;
+          break;
+
+        case "/":
+          if (liczba2 == 0) wynik = "niedziel przez zero";
+          else wynik = liczba1 / liczba2;
+          break;
+
+        default:
+          wynik = "nie wiem jaki to wynik";
+      }
+      document.write(wynik);
+    </script>
+  </body>
+</html>

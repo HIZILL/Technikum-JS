@@ -1,0 +1,32 @@
+JS w HTML instrukacja warunkowa DO WHILE
+<!DOCTYPE html>
+<html>
+    <body>
+      <script>
+          let z=5;
+          do{ // do służy do tego aby wskazać co while ma wykonac UWAGA nie zależnie od tego czy warunek jest prawdziwy czy fałszywy
+              document.write(z)
+              z+=5 // do 5 dodaje 5 i tak do 100
+          } while (z<=100) // warunek
+        </script>
+    </body>
+</html>
+
+
+JS w HTML instrukacja warunkowa DO WHILE (wypisywanie liczb dodatnich)
+<!DOCTYPE html>
+<html>
+    <body>
+      <script>
+          let x=parseInt(prompt("Podaj poczatek"));
+          let y=parseInt(prompt("Podaj koniec"));
+          do{
+              if(x%2==0) // weryfikacja liczb dodatnich (modulo ma wyjść zero=brak reszty)
+              document.write(x+" "); // dzieki takiemu zapisowi jeden wynik warunku jest obok drugiego oddzielony spacją
+              x++ // dzieki niemu nie ma nieskończonego warunku (musi być)
+          }
+
+        while(x<=y) // pętla uda sie pod warunkiem że x jest mniejsze od y
+        </script>
+    </body>
+</html>

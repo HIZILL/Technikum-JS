@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<div id="r"></div>
+<div id="d"></div>
+<div id="g"></div>
+<div id="m"></div>
+<div id="s"></div>
+
+
+
+
+
+
+    <script>
+
+
+function reset(){
+
+
+
+let teraz = new Date(); // podajesz jaka jest teraz data
+
+// TU UŻYTKOWNIK WPISUJE DATE  ⇣ ⇣ ⇣ ⇣
+let kiedys = new Date(2022,01,14,0,0,0); // do jakiej chcesz dojść (rok,miesiądz-1,dni,godziny,minuty,sekundy,milisekundy)
+
+let roznica = kiedys.getTime() - teraz.getTime(); // większą datę odejmujesz od mniejszej
+let element_r = document.getElementById("r");
+element_r.innerHTML = "Różnica: "+roznica;
+
+let dni = Math.floor((roznica/(1000*60*60*24)))
+let element_d = document.getElementById("d");
+element_d.innerHTML = "Dni: "+dni;
+
+let godziny = Math.floor((roznica)/(1000*60*60)-(dni*24)); // dni zamieniach na godziny mnożąc przez 24 ponieważ 1 dnień ma 24 godziny
+let element_g = document.getElementById("g");
+element_g.innerHTML = "Godziny: "+godziny;
+
+let minuty = Math.floor((roznica)/(1000*60)-(dni*24*60)-(godziny*60)); // dni zamieniamy na minuty i godziny zamieniamy na minuty
+let element_m = document.getElementById("m");
+element_m.innerHTML = "Minuty: "+minuty;
+
+let sek = Math.floor((roznica)/1000-(dni*24*60*60)-(godziny*60*60)-(minuty*60));
+let element_s = document.getElementById("s");
+element_s.innerHTML = "Sekundy: "+sek;
+
+// let mikisek = Math.floor((roznica)/(dni*24*60*60*1000)-(godziny*60*60*1000)-(minuty*60*1000)-(sek*1000));
+
+// Albo jedno obok drugiego z jednym getElementById()
+
+setTimeout("reset()",1000)
+
+ }
+
+ reset();
+
+
+
+
+
+    </script>
+
+</body>
+</html>

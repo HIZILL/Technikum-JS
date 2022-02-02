@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+
+
+// 1 część
+
+let n=parseInt(prompt("Podaj n większą"));
+let k=parseInt(prompt("Podaj k mniejszą"));
+
+// 2 część
+
+let n_2 = n*silnia(n-1);
+let k_2  = k*silnia(k-1);
+
+let wynik_2 = n_2;
+
+// 3 część
+
+let wynik_3 = n-k;
+
+// 4 część
+
+let wynik_4 = wynik_3;
+
+// 5 część
+
+let wynik_5 = n_2/(k_2*silnia(wynik_4));
+
+
+
+
+function silnia(k,n){
+    // 1 część
+
+if(k==0){
+    return 1;
+}
+if(n==0){
+    return 1;
+}
+
+return k*silnia(k-1);
+return n*silnia(n-1);
+// 4 część
+return wynik_4 = wynik_3*silnia(wynik_3-1);
+
+
+}
+
+/*
+WYJASNIENIE
+n!/k!⋅(n−k)!
+
+
+1 część pobieranie liczb (n i k)
+
+W funkcja oblicza silnie
+
+2 część
+Obliczanie Ilorazu z dzielenia dwóch silni
+
+próbowałem zapisać to nie dodając dodatkowych zmiennych ale mi się nie udało
+let wynik_2 = n*silnia(n-1)/k*silnia(k-1)
+
+3 część (n−k)
+Zwykłe odejmowanie
+
+4 część (n-k)!
+Przypisanie wartość dla wyniku_4 z wyniku_3 oraz obliczenie silnii z różnicy liczb
+Myślałem o czymś takim aby nie tworzyć kolejnej zmiennej wynik_4
+
+let wynik_3 = n-k;
+wynik_3 = wynik_3*silnia(wynik_3-1);
+// nie wyszło
+
+5 część (połączenie) jednego działania z drugim.
+
+Dla ułatwienia rozłożyłem to na kilka document.writów aby mi się łatwiej to robiło
+*/
+
+document.write("Liczba n: "+n);
+document.write("<br>");
+document.write("Liczba k: "+k);
+document.write("<br>");
+document.write("Silnia z n: (obliczona): "+n_2);
+document.write("<br>");
+document.write("Silnia z k: (obliczona): "+k_2);
+document.write("<br>");
+document.write("Dzielenie silni: "+wynik_2);
+document.write("<br>");
+document.write("Odejmowanie: "+wynik_3);
+document.write("<br>");
+document.write("Silnia: z odejmowania: "+silnia(wynik_4));
+document.write("<br>");
+document.write("Dwumian niutona: "+wynik_5);
+document.write("<br>");
+
+
+
+
+
+
+
+</script>
+</body>
+</html>

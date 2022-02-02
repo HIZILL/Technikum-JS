@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <!-- CO MOŻNA POBIERAC Z DATY
+    getFullYear()	Get the year as a four digit number (yyyy)
+    getMonth()	Get the month as a number (0-11)
+    getDate()	Get the day as a number (1-31)
+    getHours()	Get the hour (0-23)
+    getMinutes()	Get the minute (0-59)
+    getSeconds()	Get the second (0-59)
+    getMilliseconds()	Get the millisecond (0-999)
+    getTime()	Get the time (milliseconds since January 1, 1970)
+    getDay()	Get the weekday as a number (0-6) -->
+
+
+
+
+    <!--  Z CZEGO MOŻNA POBIERAĆ I SZUKAĆ JEDNEGO LUB CAŁYCH GRUP KOLEKCJI ,ELEMENTÓW HTML
+        getElementById()
+        getElementsTagName()
+        document.getElementsByClassName()
+        quarySelector() - szukamy po czym chcemy i wyszukuje jeden element ,który zawiera to po czym szukamy
+        quarySelectorAll() - szukamy po czym chcemy i robi nam liste elementów ,które zawierają to po czym szukamy
+    -->
+
+
+    <p id="przyklad"></p> <!--Linijka 60-->
+
+<div id="aaa"></div>  <!--gdzie wyświetlać po id="aaa"-->
+<div id="aka"></div>  <!--gdzie wyświetlać po id="aka"-->
+
+    <script>
+
+
+function zero(i){ // zwykła funkcja i jej dawanie czyli jej nazwa i w nawiasach dajesz to co ma obowiązywać
+    if(i<10){
+        return "0"+i
+    } else {
+        return i
+    }
+
+}
+
+function pokaz_czas(){ // zwykła łatwa funkcja bez argumentów tylko ten setTimeout
+let czas = new Date(); // deklaracja czasu
+let element = document.getElementById("aaa"); // gdzie wyświetlać po id="aaa"
+let ele = document.getElementById("aka"); // gdzie wyświetlać po id="aka"
+
+
+
+let month = ["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Pazidziernik","Listopad","Grudzień"]; // tablica do zmiany z cyfer na rzeczywiste nazwy miesięcy i tak to wygląda jak zastosować:    month[czas.getMonth()] !!!!
+
+
+element.innerHTML = "Data: "+zero(czas.getHours())+":"+zero(czas.getMinutes())+":"+zero(czas.getSeconds()) // co i gdzie ma się wyświetlić po w 24 linijce kodu
+
+ ele.innerHTML = "Dzień: "+zero(czas.getDate())+"."+month[czas.getMonth()]+"."+czas.getFullYear() // co i gdzie ma się wyświetlić po w 25 linijce kodu
+
+setTimeout("pokaz_czas()",1000) // nazwa funkcji i co ile ma się odświerzać po przecinku
+}
+pokaz_czas();
+
+document.getElementById("przyklad").innerHTML ="Coś tutaj" // co ma się pojawić w 25 linijce kodu nie może być document.write
+
+
+
+
+// setInterval
+let element = document.getElementById("demo");
+setInterval(function() {element.innerHTML = " Hello "+" świecie "}, 2000); // po upłynieciu 2 sek pojawi nam się hello świecie
+setInterval(function() {element.innerHTML += " Hello "+" świecie "}, 2000); // używamy jak chcemy np wyświetlić tak jak w tym przypadku co 2 sek hello świecie
+
+
+setInterval(h, 1000); // działa tak samo ale przy jakimś pojedyniczym napisie
+function h() {
+  document.getElementById("demo").innerHTML += " Hello " +" Świecie ";
+}
+
+
+// setTimeout()
+setTimeout()
+// to co jest na 66 linijce kodu
+// wykonuje się jeden raz
+
+// clearTimeout()
+// powoduje zatrzymanie wykonywania się setTimeout
+// działa tylko przy setTimeout
+
+
+
+
+
+    </script>
+</body>
+</html>
+
+

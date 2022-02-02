@@ -1,0 +1,101 @@
+
+OPERATORY PORÓWNANIA
+
+SKRÓCONE WZORY MATEMATYCZNE
++=  //Dodawanie
+-=  //odejmowanie
+*=  //mnożenie
+/=  //dzielenie
+% //(znak modulo reszta z dzielenia)
+
+Przykład
+x=x+3 lub x+=3
+
+x%3 pokaże reszte z dzielenia
+x%2==0 jak reszta z dzielenia przez dwa jest równa jeden
+
+OPERATORY PORÓWNANIA
+== // jest równe
+!= // nie jest równe
+>= // jest większe lub równe
+> // jest większe
+< // jest mniejsze
+
+OPERATORY LOGICZNE
+&& // i
+|| // lub
+! // zapszeczenie
+
+OKNA DIALOGOWE
+alert () // pojawi się tekst w formie powiadomienia
+prompt() // identycznie jak alert tylko ,że dzięki niemu deklarujemy zmienną.
+
+INSTRUKCJA WARUNKOWA
+if (warunek)
+{
+    kod
+}
+else {
+    kod jeżeli ten wcześniej jest fałszywy
+}
+
+INSTRUKCJA WARUNKOWA WIELOKROTNEGO WYBORU
+switch (zmienna)
+{   case warunek:
+    (może byś jakiś d.w)
+    break;
+
+    case 2warunek:
+    (może byś jakiś d.w)
+    break;
+
+    default:
+    // jeżeli inne warunki się nie zmienią, nie musi być ostatni
+    (może byś jakiś d.w)
+}
+Tablice
+
+let Nazwa_tablicy = new Array();
+let Nazwa_tablicy = []; // lub w nawiasach kwadratowych tak samo jak w proponowanych
+
+WŁASCIWOŚCI
+
+length - okresla długości tablicy
+length-1 - wyświetli ostatni element tablicy
+
+WYŚWIETLANIE ELEMENTÓW
+
+let imiona = ['Karol','Ania'];
+
+// Podając indeksy document.write(imiona[0], imiona[1]);
+// wszystko document.write(imiona);
+
+ZAGADNIENIA POWIAZANE Z TABLICĄ
+
+push() - może nam dodac 1 lub wiecej elementów na koniec tablicy
+unshift() - może nam dodac 1 lub wiecej elementów na początek tablicy
+pop() - usuwa z tablicy ostatni element
+shift() - usuwa z tablicy pierwszy element
+slice(od,do) - kopiuje z tablicy i zwraca nową tablice zawierającą kopiowane elementy
+splice(od,ile_wyciagnąć,element_wstawiony)
+
+OBIEKTY MATEMATYCZNE
+ceil() - zaokrągla w górę
+floor() - zaokrągla w dół
+round() - zaokrągla matematycznie
+max(a,b) - podaje wiekszą wartość
+min(a,b) - podaje mniejszą wartość
+pow(a,b) - potęgowanie
+random() - liczba pseudolosowa
+
+UŻYCIE PĘTLI
+tab[i] = min+math.floor(Math.random)*(max-min+1)
+// pierwszy nawias - początek zakresu
+//drugi nawias - koniec zakresu
+
+ZADADNIENIA POWIĄZANE Z FONTEM
+font-size - rozmiar
+font-weight - pogrubienie
+font-style - styl
+font-family - rodzina
+https://www.myfonts.com - strona na której możesz znaleźć fonty

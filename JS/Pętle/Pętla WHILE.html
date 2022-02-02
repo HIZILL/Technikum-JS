@@ -1,0 +1,55 @@
+JS w HTML instrukcja warunkowa WHILE (inkrementacja i dekrementacja)
+<!DOCTYPE html>
+<html>
+<body>
+ <script>
+          // while <1;20>
+            let x=1;
+            while(x<=20){
+            x++; // zmienimy wartość x z 1 na 2
+                document.write(x+" ");
+                x++; // pojawi się 1234567891011121314151617181920. Bez niego tworzy się nieskończony for
+            }
+
+// kiedy mamy dwa x++ to pojawi się 2468101214161820
+        </script>
+    </body>
+</html>
+
+
+JS w HTML instrukcja warunkowa  WHILE (odliczanie od zera do iluś)
+<!DOCTYPE html>
+    <html>
+         <body>
+           <script>
+               let y=parseInt(prompt("Podaj liczbe")); // użytkownik może wpidać wartośc zmiennej dzięki parseInt. Dzięki prompt mu się to wyświetla to jest okno dialogowe
+               let x=0;
+               while (x<=y){
+                   document.write(x+" ");
+                   x++;
+               }
+             </script>
+         </body>
+     </html>
+
+     DODAWANIE KTÓRE SIĘ POWIĘKSZA O 5
+     <!DOCTYPE HTML>
+     <html>
+         <head>
+             <body>
+                 <script>
+     let x =0;
+     let suma=0;
+     let ile=1;
+     let n = parseInt(prompt("Podaj liczbe"));
+
+     while(ile<=n){
+      ile++;
+      suma+=x;
+      document.write(suma+" ");
+      x+=5;
+     }
+              </script>
+            </body>
+        </head>
+     </html>

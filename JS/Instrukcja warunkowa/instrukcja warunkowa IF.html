@@ -1,0 +1,62 @@
+JS w HTML instrukcja warunkowa IF (kilka warunków)
+if ((wiek>=16 && kasa >=50) || (pogoda="dobra" && cos=16))
+<!-- Twórz na logikę masz jeden warunek to ma swój własny nawias otwierający i zamykający przy o kazji znajdując się w nawiasie z Ifa-->
+
+
+
+
+
+
+JS w HTML instrukacja warunkowa IF (Liczba jest mniejsza większa od zera)
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            let x=parseInt(prompt("Podaj liczbe"));
+
+            if(x>0){
+                document.write("Liczba jest wieksza od zero");
+            }else{
+                if (x<0){
+                    document.write("Liczba jest mniejsza od zero");
+                }else{
+                    document.write("Liczba jest rowna zero");
+                }
+
+            }
+        </script>
+    </body>
+    <!--
+        1. Zastanów sie gdzie chcesz dać if i else pamietając o tym ,że ostatni else jest w tedy jak wszystkie inne warunki mają się nie spełnić
+        2. Upewnij sie że dałeś odpowiednia ilosć nawiasów kwadratowych wiedząc o tym ,że ten po pierwszym else musi w swoich nawiasach zawierać wszystkie inne warunki.
+    -->
+</html>
+
+
+
+
+
+
+
+
+
+JS w HTML instrukacja warunkowa IF (Kasa i wiek dwie zmienne )
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            let kasa=parseInt(prompt("Podaj liczbe"));
+            let wiek=parseInt(prompt("Podaj wiek"));
+            if (kasa>=50 && wiek>=16){
+                documnet.write ("Idziesz od kina");
+            } else(kasa>=50)
+            {
+                document.write("Wez starszego");
+                 if (wiek<=16){
+                     document.write("Nie idziesz do kina");
+                 }
+
+            }
+        </script>
+    </body>
+</html>

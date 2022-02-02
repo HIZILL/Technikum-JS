@@ -1,0 +1,111 @@
+JS w HTML instrukacja warunkowa FOR (odliczanie od 1 do 5)
+<!DOCTYPE html>
+<html>
+    <body>
+      <script>
+            let x=1;
+            document.write ("Pentla wykona sie: "); // musisz dać przed for ponieważ w innym przypadku wykona się ona 5 razy.
+            for(x;x<=5;++x){
+                document.write(x+" "); // jak wypisujesz taką zmienną to pamiętaj aby tam nic innego nie wpisywać ponieważ wykona się tyle razy ile jest w warunku fora
+
+                // Pojawi się Pentla wykona sie: 12345
+            }
+        </script>
+
+    </body>
+</html>
+
+JS w HTML instrukacja warunkowa FOR (odliczanie od 1 do 5)
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+    <!-- Dwa sposoby -->
+    <script>
+        Imiona=[1,2,3,4,5]
+        for (i=0;i<Imiona.length;i++){
+            document.write(Imiona[i]+"<br>");
+        }
+
+       Imiona=[1,2,3,4,5]
+       for ( i in Imiona){
+       document.write(Imiona[i]+"<br>");
+       }
+    </script>
+
+</body>
+</html>
+
+JS w HTML instrukacja warunkowa FOR (odliczanie od 100 do 50)
+<!DOCTYPE html>
+<html>
+    <body>
+      <script>
+      document.write("Odliczanie od 100 do 50: ");
+          for (z=100;z>=50;z--){
+              document.write(z+" "); // tak musimy zapisac jeżeli chcemy aby jeden wynik był oddzielony od drugiego przecinkiem.
+          }
+        </script>
+    </body>
+</html>
+
+
+JS w HTML FOR (nowe zagadnienie length)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let imiona = new Array(5)
+        for (i=0;i<imiona.length;i++){
+            imiona[i]=parseFloat(prompt("Podaj"))
+            document.write(imiona[i]+"<br><br><br>")
+        }
+        document.write("Poda wszystkie te liczby jedna obok drugiej jakie podales")
+        document.write("<br>")
+        document.write(imiona)
+
+
+
+MNOŻENIE LICZB PRZEZ TAKĄ LICZBĘ TYLE ILE PODA UŻYTKOWNIK
+let m =parseInt(prompt("Podaj długość"));
+let k =parseInt(prompt("Liczbe"));
+// let min=parseInt(prompt("Podaj najmniejsza"));
+// let maka=parseInt(prompt("Podaj najwieksza"));
+        let tab = new Array(m);
+        for(let i=0;i<tab.length;i++){
+            tab[i]=Math.pow(k,i)
+        }
+        // for(let i=m-1;i>=0;i--){
+        //     document.write(tab);
+        //     tab[i]= min+Math.floor(Math.random()*(maka-min+1))
+
+        // }
+        document.write(tab);
+
+    </script>
+
+</body>
+</html>
+
+
+JS w HTML wypisuje kolejne wyniki mnożenia
+<!DOCTYPE html>
+<html>
+  <head> </head>
+  <body>
+    <script>
+        let x = prompt("ile");
+        let a =3;
+        for(a;a<=x;a*=2){
+            document.write(a +"<br>");
+        }
+    </script>
+  </body>
+</html>

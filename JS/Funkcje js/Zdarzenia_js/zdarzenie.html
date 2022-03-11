@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouseover i mouseout</title>
+
+    <script>
+
+
+
+function mouseOver() {
+  document.getElementById("a").style.color = "red";
+  document.getElementById("a").style.textDecoration = "underline";  
+}
+
+function mouseOut() {
+  document.getElementById("a").style.color = "black";
+  document.getElementById("a").style.textDecoration = "none";
+}
+
+function mouseMove_2() {
+  document.getElementById("a_2").style.color = "red";
+  document.getElementById("a_2").style.textDecoration = "underline";  
+}
+
+function mouseOut_2() {
+  document.getElementById("a_2").style.color = "black";
+  document.getElementById("a_2").style.textDecoration = "none";
+}
+
+function mouseUp(){
+
+  document.getElementById("b").style.color = "black";
+  document.getElementById("b").style.textDecoration = "none";
+}
+
+function mouseDown(){
+
+  document.getElementById("b").style.color = "red";
+  document.getElementById("b").style.textDecoration = "underline"; 
+
+}
+
+function mousemove_2(){
+  document.getElementById("c").style.color = "red";
+  document.getElementById("c").style.textDecoration = "underline"; 
+}
+
+function mouseOver_2() {
+  document.getElementById("d").style.color = "red";
+  document.getElementById("d").style.textDecoration = "underline";  
+}
+
+function focus(){
+  document.getElementById("e").style.color = "red";
+  document.getElementById("e").style.textDecoration = "underline";  
+}
+
+function blur(){
+  document.getElementById("e").style.color = "black";
+  document.getElementById("e").style.textDecoration = "none";  
+}
+
+function focus_2(){
+  document.getElementById("f").style.color = "red";
+  document.getElementById("f").style.textDecoration = "underline";  
+}
+
+function blur_2(){
+  document.getElementById("f").style.color = "black";
+  document.getElementById("f").style.textDecoration = "none";  
+}
+
+
+function select(){
+  document.getElementById("g").style.color = "red";
+  document.getElementById("g").style.textDecoration = "underline";  
+}
+
+function select_2(){
+  document.getElementById("h").style.color = "red";
+  document.getElementById("h").style.textDecoration = "underline";  
+}
+
+function click(){
+  document.getElementById("i").style.color = "red";
+  document.getElementById("i").style.textDecoration = "underline";  
+}
+
+function click_2(){
+  document.getElementById("i_2").style.color = "red";
+  document.getElementById("i_2").style.textDecoration = "underline";  
+}
+
+function click_3(){
+  document.getElementById("i_3").style.color = "red";
+  document.getElementById("i_3").style.textDecoration = "underline";  
+}
+
+function change(){
+  document.getElementById("J").style.color = "red";
+  document.getElementById("J").style.textDecoration = "underline";  
+}
+    </script>
+</head>
+<body>
+
+<h1>MOUSEOVER I MOUSEOUT</h1>
+    <p id="a" onmouseover="mouseOver()" onmouseout="mouseOut()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+    Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.<p>
+
+
+      <h2>Przy przycisku działa tylko mausemove</h2>
+      <button id="a_2" onmouseover="mouseMove_2()" onmouseout="mouseOut_2()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+        Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</button>
+
+
+      <h1>MOUSEUP I MOUSEDOWN</h1>
+      <h2>Jak klikniemy to też zadziała</h2>
+      <p id="b" onmouseUp="mouseUp()" onmouseDown="mouseDown()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+        Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</p>
+
+
+        <h1>MOUSEMOVE bez(mouseout)</h1>
+        <h2>Mouseover i Mousemove działaja tak samo </h2>
+
+<p id="c" onmousemove="mousemove_2()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+  Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</p>
+
+  <h1>MOUSEOVER bez(mouseout)</h1>
+  <p id="d" onmouseover="mouseOver_2()" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+    Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.<p>
+
+      <h1>FOCUS I BLUR</h1>
+      <h2>Focus i blur nie działają tak jak powinny. Zamiast nich można użyć mouseover/mouseup i mouseout (NA TEKŚCIE) na przycisku działają ok</h2>
+
+      <p id="e" onfocus="focus()" onblur="blur()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+        Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.<p>
+
+
+          <button id="f" onfocus="focus_2()" onblur="blur_2()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+            Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</button>
+
+            <h1>SELECT</h1>
+            <h2>Nie działa przy tekście można go zastąpić mouseover jeżeli od razu po najechaniu tekstu chcemy uzyskać jakis efekt lub mouseup jeżeli chcemy uzyskać jakis efekt po dotknieciu tekstu DZIAŁA TYLKO JAK COS ZAZNACZAMY </h2>
+   
+
+              <textarea id="h" onselect="select_2()" rows="10" cols="50" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+              Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</textarea>
+
+              <p id="g" onselect="select()" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+                Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</p>
+
+                <h1>CLICK</h1>
+                <h2>Nie działa przy zwykłym tekście</h2>
+                <p id="i" onclick="click()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+                  Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</p>
+
+
+
+                  
+                  <textarea id="i_3" onclick="click_3()" rows="10" cols="50" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+                    Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</textarea>
+
+
+                <button id="i_2" onclick="click_2()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas possimus libero deleniti et iure ab laborum qui inventore culpa praesentium, illum ea. Deleniti quasi cupiditate unde, earum reprehenderit enim saepe.
+                  Nihil cum vel recusandae incidunt, culpa deleniti provident nulla neque omnis modi reprehenderit consequuntur sed! Dolorem voluptate sunt sit quisquam natus veritatis laboriosam necessitatibus cum sed? Quia iste tenetur voluptas.</button>
+
+                  <h1>CHANGE</h1>
+                  <h2>Zdarzenie change nie ma jednokrotnego przeznaczenia </h2>
+            
+<p></p>
+
+      
+
+
+
+ 
+
+</body>
+</html>

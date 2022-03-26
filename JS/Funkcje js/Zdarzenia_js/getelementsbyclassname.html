@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getElementsByClassName - jak to zrobić i inne pobieracze </title>
+
+</head>
+<script>
+    function click0() {
+       let zmienna = document.getElementsByClassName("a")
+       for(i=0;i<zmienna.length;i++)
+      zmienna [i].innerHTML = "Dzień dobry" ;
+
+    }
+</script>
+<body>
+
+    <button class="a" onclick="click0()">Click me</button>
+    <p class="a" onclick="click0()"> </p>
+
+
+
+
+
+
+</body>
+</html>

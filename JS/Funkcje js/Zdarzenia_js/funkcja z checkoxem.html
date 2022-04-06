@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz</title>
+</head>
+
+
+<body>
+
+    <form name="formularz">
+        <label>Imie: <input type="text" name="Imie" onchange="moja_2()"></label><br>
+        <label>Znacznik: <input type="checkbox" name="zaznacz" onchange="moja()"></label><br>
+
+
+    </form>
+<div id="A"></div>
+<div id="B"></div>
+
+<script>
+    let p = 0;
+    let n = 0
+    function moja(){
+        if(document.forms.formularz.zaznacz.checked){
+            p++;
+            console.log('Brawo' + p);
+        } else {
+            n++;
+            console.log('NJIeee' + n);
+        }
+    }
+
+moja();
+    document.getElementById("A").innerHTML = document.forms.formularz.Imie.value;
+
+    function moja_2(){
+        let a = document.forms.formularz.Imie.value;
+        console.log(a);
+    }
+
+
+
+
+
+
+</script>
+
+</body>
+
+</html>
